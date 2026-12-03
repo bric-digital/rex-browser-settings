@@ -1,5 +1,7 @@
 # rex-browser-settings
 
+Current release: `v0.1.0`. Versions follow rex-core's rule: [RELEASING.md](https://github.com/bric-digital/rex-core/blob/main/RELEASING.md).
+
 REX module for detecting browser settings such as default search engine.
 
 ## Detection Strategy

@@ -1,36 +1,37 @@
 {
    "name": "@bric/rex-browser-settings",
-   "version": "0.0.1",
+   "version": "0.1.0",
    "description": "REX module for detecting browser settings such as default search engine.",
    "keywords": [
-       "extension",
-       "rex"
+      "extension",
+      "rex"
    ],
    "author": "Behavioral Research Innovation Center",
    "type": "module",
    "homepage": "https://github.com/bric-digital/rex-browser-settings",
    "bugs": {
-       "url": "https://github.com/bric-digital/rex-browser-settings/issues"
+      "url": "https://github.com/bric-digital/rex-browser-settings/issues"
    },
    "repository": {
-       "type": "git",
-       "url": "git+https://github.com/bric-digital/rex-browser-settings.git"
+      "type": "git",
+      "url": "git+https://github.com/bric-digital/rex-browser-settings.git"
    },
    "exports": {
-       "./service-worker": "./src/service-worker.mts"
+      "./service-worker": "./src/service-worker.mts"
    },
    "scripts": {
-       "build": "tsc",
-       "lint": "eslint src",
-       "pretest": "node tests/scripts/build-test-bundle.js",
-       "test": "playwright test",
-       "test:ci": "playwright test --reporter=dot",
-       "test:debug": "playwright test --debug",
-       "test:headed": "playwright test --headed",
-       "test:ui": "playwright test --ui",
-       "test:unit": "playwright test specs/"
+      "build": "tsc",
+      "lint": "eslint src",
+      "pretest": "node tests/scripts/build-test-bundle.js",
+      "test": "playwright test",
+      "test:ci": "playwright test --reporter=dot",
+      "test:debug": "playwright test --debug",
+      "test:headed": "playwright test --headed",
+      "test:ui": "playwright test --ui",
+      "test:unit": "playwright test specs/",
+      "release:tag": "node scripts/tag-release.mjs"
    },
    "dependencies": {
-       "@bric/rex-core": "github:bric-digital/rex-core"
+      "@bric/rex-core": "github:bric-digital/rex-core#v0.1.0"
    }
 }
